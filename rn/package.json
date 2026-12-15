@@ -1,0 +1,26 @@
+{
+  "name": "@modula/docs",
+  "version": "2.0.0-dev.1",
+  "description": "Documentation and guides for Modula \u2014 React Native + react-native-web.",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "tsx --test tests/*.test.ts",
+    "build:web": "node scripts/build-web.mjs",
+    "verify": "npm run typecheck && npm test && npm run build:web"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-native": "^0.82.0",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3"
+  }
+}
